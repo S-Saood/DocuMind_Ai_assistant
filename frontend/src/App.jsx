@@ -27,7 +27,7 @@ import {
 
 
 function App() {
-  const[regsiter, setRegister]=useState(false)
+  const[regsiter, setRegister]=useState(true)
 
   const documents = [
     { id: 1, name: "Company-Policy.pdf", size: "2.4 MB", status: "Ready" },
